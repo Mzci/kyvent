@@ -1,0 +1,1 @@
+import loader;print(loader.load_config())
